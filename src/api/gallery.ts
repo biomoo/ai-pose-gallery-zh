@@ -88,32 +88,20 @@ export const posesQuery = queryOptions({
 export const costumesQuery = queryOptions({
   queryKey: ['gallery', 'costumes'],
   staleTime: Infinity,
-  queryFn: async () => {
-    const lists = await Promise.all(['/data/costume-zh.json', '/data/costume-anime-zh.json', '/data/costume-gia-anime-zh.json', '/data/costume-shisei-zh.json'].map(async (url) => {
-      const res = await fetch(url)
-      if (!res.ok) throw new Error(`加载服装数据失败: HTTP ${res.status}`)
-      return (await res.json()) as CostumeItem[]
-    }))
-    return lists.flat()
-  },
+  // Pose-only deployment: costume library intentionally not shipped.
+  queryFn: async (): Promise<CostumeItem[]> => [],
 })
 
 export const portraitsQuery = queryOptions({
   queryKey: ['gallery', 'portraits'],
   staleTime: Infinity,
-  queryFn: async () => {
-    const res = await fetch('/data/portrait-zh.json')
-    if (!res.ok) throw new Error(`加载人像数据失败: HTTP ${res.status}`)
-    return (await res.json()) as PortraitItem[]
-  },
+  // Pose-only deployment: portrait library intentionally not shipped.
+  queryFn: async (): Promise<PortraitItem[]> => [],
 })
 
 export const charactersQuery = queryOptions({
   queryKey: ['gallery', 'characters'],
   staleTime: Infinity,
-  queryFn: async () => {
-    const res = await fetch('/data/character-zh.json')
-    if (!res.ok) throw new Error(`加载角色卡数据失败: HTTP ${res.status}`)
-    return (await res.json()) as CharacterCardItem[]
-  },
+  // Pose-only deployment: character-card library intentionally not shipped.
+  queryFn: async (): Promise<CharacterCardItem[]> => [],
 })
