@@ -1,6 +1,6 @@
 // Vercel Function: /api/proxy
 // Reuses the upstream Cloudflare proxy handler (whitelist, body limit, redirect blocking).
-import { handleProxy } from '../functions/api/proxy'
+import { handleProxy } from '../functions/api/proxy.js'
 
 export const config = { runtime: 'nodejs', maxDuration: 300 }
 
