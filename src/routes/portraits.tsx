@@ -187,10 +187,10 @@ function PortraitsPage() {
           }}
         >
           <SelectTrigger className="w-full bg-background">
-            <SelectValue placeholder={t('全部 51 款日系发型')} />
+            <SelectValue placeholder={t('全部发型')} />
           </SelectTrigger>
           <SelectContent>
-            <SelectItem value="all">{t('全部 51 款日系发型')}</SelectItem>
+            <SelectItem value="all">{t('全部发型')}</SelectItem>
             {styleOptions.map((s) => (
               <SelectItem key={s} value={s}>
                 {term(s)}

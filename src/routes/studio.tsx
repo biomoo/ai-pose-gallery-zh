@@ -642,7 +642,7 @@ function StudioPage() {
                           <IdCardIcon className="size-5" />
                         </div>
                         <div className="min-w-0">
-                          <div className="text-xs font-medium text-foreground">{t('+ 选原创角色卡（1,000 张）')}</div>
+                          <div className="text-xs font-medium text-foreground">{t('+ 选原创角色卡（0 张）')}</div>
                           <div className="truncate text-[11px] text-muted-foreground">{t('自带三视图与全套服装拆解，多姿势一致性更高')}</div>
                         </div>
                       </Link>

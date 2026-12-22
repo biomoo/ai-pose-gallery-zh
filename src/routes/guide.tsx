@@ -17,7 +17,7 @@ function GuidePage() {
       <Section title={t('角色合成流程')} className="@lg/section:grid-cols-3">
         <div className="rounded-2xl bg-background p-4">
           <Badge>{t('1. 人像')}</Badge>
-          <h3 className="mt-2 text-sm font-semibold">{t('人像颜值库 (1,499)')}</h3>
+          <h3 className="mt-2 text-sm font-semibold">{t('人像颜值库 (0)')}</h3>
           <p className="mt-1 text-xs text-muted-foreground">
             {t('挑选五官与发型参考，或在合成台直接上传自定义人像图，锁定角色面部特征。')}
           </p>
@@ -25,9 +25,9 @@ function GuidePage() {
 
         <div className="rounded-2xl bg-background p-4">
           <Badge>{t('2. 服装')}</Badge>
-          <h3 className="mt-2 text-sm font-semibold">{t('服装穿搭库 (3,224)')}</h3>
+          <h3 className="mt-2 text-sm font-semibold">{t('服装穿搭库 (0)')}</h3>
           <p className="mt-1 text-xs text-muted-foreground">
-            {t('按全部 / 现实 / 二次元及来源、分类、标签挑选；含ギア写实 1,407 套、Shisei 中国历代 57 套（227 视角）、ギア动漫 1,320 套与 CharaDB 二次元 440 套。')}
+            {t('本部署只保留姿势库，服装图库未收录；可在合成台直接上传自定义服装图。')}
           </p>
         </div>
 

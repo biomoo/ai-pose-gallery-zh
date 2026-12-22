@@ -59,7 +59,7 @@ function DashboardPage() {
           title={t('总参考图')}
           value={formatNumber(totalImages)}
           icon={<LayersIcon />}
-          desc={t('{n} 本地高清图', { n: formatNumber(12022 + characters.length * 2) })}
+          desc={t('{n} 本地高清图', { n: formatNumber(posesData.items.length * 2) })}
         />
         <StatCard
           title={t('动作姿势 (Pose)')}
@@ -71,13 +71,13 @@ function DashboardPage() {
           title={t('服装穿搭 (Costume)')}
           value={t('{n} 套', { n: formatNumber(costumes.length) })}
           icon={<ShirtIcon />}
-          desc={t('现实 1,407 · 二次元 440')}
+          desc={t('本部署未收录，可上传自定义图')}
         />
         <StatCard
           title={t('人像颜值 (Portrait)')}
           value={t('{n} 张', { n: formatNumber(portraits.length) })}
           icon={<UserRoundIcon />}
-          desc={t('CC0 协议 · 51 款发型')}
+          desc={t('本部署未收录，可上传自定义图')}
         />
       </div>
 
@@ -115,7 +115,7 @@ function DashboardPage() {
         >
           <div className="flex items-center justify-between">
             <h2 className="text-base font-semibold">{t('🕺 动作姿势库')}</h2>
-            <Badge variant="secondary">1,439</Badge>
+            <Badge variant="secondary">{formatNumber(posesData.items.length)}</Badge>
           </div>
           <div className="mt-3 grid grid-cols-4 gap-1.5">
             {posesData.groups.slice(0, 4).map((g) => (
@@ -157,7 +157,7 @@ function DashboardPage() {
         >
           <div className="flex items-center justify-between">
             <h2 className="text-base font-semibold">{t('👤 人像颜值库')}</h2>
-            <Badge variant="secondary">1,499</Badge>
+            <Badge variant="secondary">{formatNumber(portraits.length)}</Badge>
           </div>
           <div className="mt-3 grid grid-cols-4 gap-1.5">
             {portraits.slice(0, 4).map((p) => (
